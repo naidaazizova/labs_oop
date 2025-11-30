@@ -1,0 +1,5 @@
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net6.0/UniSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net6.0/UniSystem.AssemblyInfoInputs.cache
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net6.0/UniSystem.AssemblyInfo.cs
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net6.0/UniSystem.csproj.CoreCompileInputs.cache
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net6.0/UniSystem.sourcelink.json

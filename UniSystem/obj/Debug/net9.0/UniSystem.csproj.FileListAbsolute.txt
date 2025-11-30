@@ -1,0 +1,15 @@
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.AssemblyInfoInputs.cache
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.AssemblyInfo.cs
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.csproj.CoreCompileInputs.cache
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.sourcelink.json
+/Users/naidaazizova/labs_oop-1/UniSystem/bin/Debug/net9.0/UniSystem
+/Users/naidaazizova/labs_oop-1/UniSystem/bin/Debug/net9.0/UniSystem.deps.json
+/Users/naidaazizova/labs_oop-1/UniSystem/bin/Debug/net9.0/UniSystem.runtimeconfig.json
+/Users/naidaazizova/labs_oop-1/UniSystem/bin/Debug/net9.0/UniSystem.dll
+/Users/naidaazizova/labs_oop-1/UniSystem/bin/Debug/net9.0/UniSystem.pdb
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.dll
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/refint/UniSystem.dll
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.pdb
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/UniSystem.genruntimeconfig.cache
+/Users/naidaazizova/labs_oop-1/UniSystem/obj/Debug/net9.0/ref/UniSystem.dll
