@@ -1,0 +1,15 @@
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.AssemblyInfoInputs.cache
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.AssemblyInfo.cs
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.csproj.CoreCompileInputs.cache
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.sourcelink.json
+/Users/naidaazizova/labs_oop-1/InventorySystem/bin/Debug/net9.0/InventorySystem
+/Users/naidaazizova/labs_oop-1/InventorySystem/bin/Debug/net9.0/InventorySystem.deps.json
+/Users/naidaazizova/labs_oop-1/InventorySystem/bin/Debug/net9.0/InventorySystem.runtimeconfig.json
+/Users/naidaazizova/labs_oop-1/InventorySystem/bin/Debug/net9.0/InventorySystem.dll
+/Users/naidaazizova/labs_oop-1/InventorySystem/bin/Debug/net9.0/InventorySystem.pdb
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.dll
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/refint/InventorySystem.dll
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.pdb
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/InventorySystem.genruntimeconfig.cache
+/Users/naidaazizova/labs_oop-1/InventorySystem/obj/Debug/net9.0/ref/InventorySystem.dll
