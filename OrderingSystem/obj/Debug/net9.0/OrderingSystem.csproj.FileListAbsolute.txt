@@ -1,0 +1,15 @@
+/Users/naidaazizova/labs_oop-1/OrderingSystem/bin/Debug/net9.0/OrderingSystem
+/Users/naidaazizova/labs_oop-1/OrderingSystem/bin/Debug/net9.0/OrderingSystem.deps.json
+/Users/naidaazizova/labs_oop-1/OrderingSystem/bin/Debug/net9.0/OrderingSystem.runtimeconfig.json
+/Users/naidaazizova/labs_oop-1/OrderingSystem/bin/Debug/net9.0/OrderingSystem.dll
+/Users/naidaazizova/labs_oop-1/OrderingSystem/bin/Debug/net9.0/OrderingSystem.pdb
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.AssemblyInfoInputs.cache
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.AssemblyInfo.cs
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.csproj.CoreCompileInputs.cache
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.sourcelink.json
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.dll
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/refint/OrderingSystem.dll
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.pdb
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/OrderingSystem.genruntimeconfig.cache
+/Users/naidaazizova/labs_oop-1/OrderingSystem/obj/Debug/net9.0/ref/OrderingSystem.dll
